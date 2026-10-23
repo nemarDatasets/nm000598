@@ -1,0 +1,24 @@
+{
+ "mode": "seg",
+ "runs": 70,
+ "subjects": [
+  "sub-01",
+  "sub-02",
+  "sub-03",
+  "sub-04",
+  "sub-05",
+  "sub-06",
+  "sub-07",
+  "sub-08",
+  "sub-09",
+  "sub-10",
+  "sub-11"
+ ],
+ "n_subjects": 11,
+ "hours": 9.440859999999999,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true,
+ "max_rel_err_f32": 0.0,
+ "hours_without_buffers": 7.525304444444446,
+ "n_electrodes": 87
+}

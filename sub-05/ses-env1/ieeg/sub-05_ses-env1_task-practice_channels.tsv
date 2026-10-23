@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+E1	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 1; anat_loc 'Anterior hippocampus'; hemisphere R; source file electrode_57.mat
+E3	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 3; anat_loc 'Anterior hippocampus'; hemisphere R; source file electrode_58.mat
+E13	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 13; anat_loc 'Posterior hippocampus'; hemisphere R; source file electrode_47.mat
+E14	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 14; anat_loc 'Posterior hippocampus'; hemisphere R; source file electrode_48.mat
+E15	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 15; anat_loc 'Posterior hippocampus'; hemisphere R; source file electrode_49.mat
+E179	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 179; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_50.mat
+E180	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 180; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_51.mat
+E181	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 181; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_52.mat
+E182	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 182; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_53.mat
+E183	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 183; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_54.mat
+E193	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 193; anat_loc 'Posterior hippocampus'; hemisphere L; source file electrode_55.mat
+E194	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 194; anat_loc 'Posterior hippocampus'; hemisphere L; source file electrode_56.mat

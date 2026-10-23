@@ -1,0 +1,18 @@
+{
+  "TaskName": "navigation",
+  "TaskDescription": "Navigation trials of the navigation-and-mental-simulation block (release nav_and_sim_trials.nav_eeg): the participant navigates a route between two stores in a virtual town. Trials are concatenated; each trial carries the release 2 s buffer at both ends.",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "AuthorsPreprocessing": {
+      "Description": "initial preprocessing steps as described in Seger et al. 2023, then downsampled to 250 Hz (record text)"
+    }
+  },
+  "iEEGReference": "n/a (not stated in the record)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "depth electrodes; hippocampal contacts only (release anat_loc)",
+  "SEEGChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "RecordingType": "epoched",
+  "RecordingDuration": 979.66
+}

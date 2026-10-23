@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+E1	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 1; anat_loc 'Anterior hippocampus'; hemisphere R; source file electrode_74.mat
+E12	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 12; anat_loc 'Posterior hippocampus'; hemisphere R; source file electrode_69.mat
+E129	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 129; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_68.mat
+E130	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 130; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_70.mat
+E131	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 131; anat_loc 'Anterior hippocampus'; hemisphere L; source file electrode_71.mat
+E139	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 139; anat_loc 'Posterior hippocampus'; hemisphere L; source file electrode_72.mat
+E140	SEEG	n/a	n/a	n/a	250.0	n/a (not stated in the record)	n/a	good	n/a	release elec_ID 140; anat_loc 'Posterior hippocampus'; hemisphere L; source file electrode_73.mat

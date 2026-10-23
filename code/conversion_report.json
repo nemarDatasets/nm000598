@@ -1,0 +1,1546 @@
+[
+{
+"subject": 1,
+"session": "ses-env2",
+"task": "navigation",
+"stem": "sub-01_ses-env2_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 244915,
+"dur_s": 979.66,
+"buffer_s": 172.0,
+"release_dtypes": [
+"int16",
+"uint16"
+],
+"written_as": "int16",
+"n_trials_cast_exact_to_int16": 1,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 1,
+"session": "ses-env2",
+"task": "simulation",
+"stem": "sub-01_ses-env2_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 107101,
+"dur_s": 428.404,
+"buffer_s": 172.0,
+"release_dtypes": [
+"int16",
+"uint16"
+],
+"written_as": "int16",
+"n_trials_cast_exact_to_int16": 3,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 1,
+"session": "ses-env2",
+"task": "practice",
+"stem": "sub-01_ses-env2_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 6,
+"n_samples": 64250,
+"dur_s": 257.0,
+"buffer_s": 48.0,
+"release_dtypes": [
+"int16"
+],
+"written_as": "int16",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 1,
+"session": "ses-env2",
+"task": "storefront",
+"stem": "sub-01_ses-env2_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"int16",
+"uint16"
+],
+"written_as": "int16",
+"n_trials_cast_exact_to_int16": 1,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 1,
+"session": "ses-env2",
+"task": "crosshair",
+"stem": "sub-01_ses-env2_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"int16",
+"uint16"
+],
+"written_as": "int16",
+"n_trials_cast_exact_to_int16": 1,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 2,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-02_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 376222,
+"dur_s": 1504.888,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 2,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-02_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 136864,
+"dur_s": 547.456,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 2,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-02_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 6,
+"n_samples": 111613,
+"dur_s": 446.452,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 2,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-02_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 2,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-02_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 2,
+"session": "ses-env2",
+"task": "navigation",
+"stem": "sub-02_ses-env2_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 312462,
+"dur_s": 1249.848,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 2,
+"session": "ses-env2",
+"task": "simulation",
+"stem": "sub-02_ses-env2_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 125849,
+"dur_s": 503.396,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 2,
+"session": "ses-env2",
+"task": "practice",
+"stem": "sub-02_ses-env2_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 6,
+"n_samples": 146308,
+"dur_s": 585.232,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 2,
+"session": "ses-env2",
+"task": "storefront",
+"stem": "sub-02_ses-env2_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 2,
+"session": "ses-env2",
+"task": "crosshair",
+"stem": "sub-02_ses-env2_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 3,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-03_ses-env1_task-navigation_ieeg",
+"n_trials": 11,
+"n_channels": 5,
+"n_samples": 93016,
+"dur_s": 372.064,
+"buffer_s": 44.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 3,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-03_ses-env1_task-simulation_ieeg",
+"n_trials": 11,
+"n_channels": 5,
+"n_samples": 45724,
+"dur_s": 182.896,
+"buffer_s": 44.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 3,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-03_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 5,
+"n_samples": 113584,
+"dur_s": 454.336,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 3,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-03_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 5,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 3,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-03_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 5,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 3,
+"session": "ses-env2",
+"task": "navigation",
+"stem": "sub-03_ses-env2_task-navigation_ieeg",
+"n_trials": 32,
+"n_channels": 5,
+"n_samples": 222890,
+"dur_s": 891.56,
+"buffer_s": 128.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 3,
+"session": "ses-env2",
+"task": "simulation",
+"stem": "sub-03_ses-env2_task-simulation_ieeg",
+"n_trials": 32,
+"n_channels": 5,
+"n_samples": 108391,
+"dur_s": 433.564,
+"buffer_s": 128.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 3,
+"session": "ses-env2",
+"task": "practice",
+"stem": "sub-03_ses-env2_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 5,
+"n_samples": 109461,
+"dur_s": 437.844,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 3,
+"session": "ses-env2",
+"task": "storefront",
+"stem": "sub-03_ses-env2_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 5,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 3,
+"session": "ses-env2",
+"task": "crosshair",
+"stem": "sub-03_ses-env2_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 5,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 4,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-04_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 9,
+"n_samples": 316616,
+"dur_s": 1266.464,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 4,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-04_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 9,
+"n_samples": 130365,
+"dur_s": 521.46,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 4,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-04_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 9,
+"n_samples": 126647,
+"dur_s": 506.588,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 4,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-04_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 9,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 4,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-04_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 9,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 4,
+"session": "ses-env2",
+"task": "navigation",
+"stem": "sub-04_ses-env2_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 9,
+"n_samples": 261508,
+"dur_s": 1046.032,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 4,
+"session": "ses-env2",
+"task": "simulation",
+"stem": "sub-04_ses-env2_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 9,
+"n_samples": 122258,
+"dur_s": 489.032,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 4,
+"session": "ses-env2",
+"task": "practice",
+"stem": "sub-04_ses-env2_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 9,
+"n_samples": 92679,
+"dur_s": 370.716,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 4,
+"session": "ses-env2",
+"task": "storefront",
+"stem": "sub-04_ses-env2_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 9,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 4,
+"session": "ses-env2",
+"task": "crosshair",
+"stem": "sub-04_ses-env2_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 9,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env2"
+]
+},
+{
+"subject": 5,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-05_ses-env1_task-navigation_ieeg",
+"n_trials": 42,
+"n_channels": 12,
+"n_samples": 268958,
+"dur_s": 1075.832,
+"buffer_s": 168.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 5,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-05_ses-env1_task-simulation_ieeg",
+"n_trials": 42,
+"n_channels": 12,
+"n_samples": 111350,
+"dur_s": 445.4,
+"buffer_s": 168.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 5,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-05_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 12,
+"n_samples": 89198,
+"dur_s": 356.792,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 5,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-05_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 12,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 5,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-05_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 12,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 6,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-06_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 328509,
+"dur_s": 1314.036,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 6,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-06_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 6,
+"n_samples": 104946,
+"dur_s": 419.784,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 6,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-06_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 6,
+"n_samples": 109868,
+"dur_s": 439.472,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 6,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-06_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 6,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-06_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 7,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-07_ses-env1_task-navigation_ieeg",
+"n_trials": 42,
+"n_channels": 3,
+"n_samples": 385250,
+"dur_s": 1541.0,
+"buffer_s": 168.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 7,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-07_ses-env1_task-simulation_ieeg",
+"n_trials": 42,
+"n_channels": 3,
+"n_samples": 142071,
+"dur_s": 568.284,
+"buffer_s": 168.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 7,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-07_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 3,
+"n_samples": 87758,
+"dur_s": 351.032,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 7,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-07_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 3,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 7,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-07_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 3,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 8,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-08_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 7,
+"n_samples": 408223,
+"dur_s": 1632.892,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 8,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-08_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 7,
+"n_samples": 69134,
+"dur_s": 276.536,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 8,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-08_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 7,
+"n_samples": 121290,
+"dur_s": 485.16,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 8,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-08_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 7,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 8,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-08_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 7,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 9,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-09_ses-env1_task-navigation_ieeg",
+"n_trials": 40,
+"n_channels": 6,
+"n_samples": 394313,
+"dur_s": 1577.252,
+"buffer_s": 160.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 9,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-09_ses-env1_task-simulation_ieeg",
+"n_trials": 40,
+"n_channels": 6,
+"n_samples": 77296,
+"dur_s": 309.184,
+"buffer_s": 160.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 9,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-09_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 6,
+"n_samples": 397673,
+"dur_s": 1590.692,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 9,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-09_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 9,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-09_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 6,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 10,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-10_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 4,
+"n_samples": 340828,
+"dur_s": 1363.312,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 10,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-10_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 4,
+"n_samples": 76328,
+"dur_s": 305.312,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 10,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-10_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 4,
+"n_samples": 90587,
+"dur_s": 362.348,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 10,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-10_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 4,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 10,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-10_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 4,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 11,
+"session": "ses-env1",
+"task": "navigation",
+"stem": "sub-11_ses-env1_task-navigation_ieeg",
+"n_trials": 43,
+"n_channels": 3,
+"n_samples": 307916,
+"dur_s": 1231.664,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 11,
+"session": "ses-env1",
+"task": "simulation",
+"stem": "sub-11_ses-env1_task-simulation_ieeg",
+"n_trials": 43,
+"n_channels": 3,
+"n_samples": 121723,
+"dur_s": 486.892,
+"buffer_s": 172.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 11,
+"session": "ses-env1",
+"task": "practice",
+"stem": "sub-11_ses-env1_task-practice_ieeg",
+"n_trials": 12,
+"n_channels": 3,
+"n_samples": 86832,
+"dur_s": 347.328,
+"buffer_s": 48.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 11,
+"session": "ses-env1",
+"task": "storefront",
+"stem": "sub-11_ses-env1_task-storefront_ieeg",
+"n_trials": 16,
+"n_channels": 3,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+},
+{
+"subject": 11,
+"session": "ses-env1",
+"task": "crosshair",
+"stem": "sub-11_ses-env1_task-crosshair_ieeg",
+"n_trials": 16,
+"n_channels": 3,
+"n_samples": 36000,
+"dur_s": 144.0,
+"buffer_s": 64.0,
+"release_dtypes": [
+"float64"
+],
+"written_as": "float32",
+"n_trials_cast_exact_to_int16": 0,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 0,
+"env": [
+"env1"
+]
+}
+]

@@ -1,0 +1,32 @@
+{
+  "Name": "Hippocampal theta during navigation and mental simulation (Seger, Lega, Ekstrom 2023; Zenodo 8058006) - private NEMAR copy, derivative",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Sarah Seger",
+    "Brad C Lega",
+    "Arne D Ekstrom"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.8058006 (Seger S, Lega BC, Ekstrom AD, 2023) and the paper Seger SE, Kriegel JLS, Lega BC, Ekstrom AD, 'Memory-related processing is the primary driver of human hippocampal theta oscillations', Neuron 2023, doi:10.1016/j.neuron.2023.06.015.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.8058006",
+    "https://doi.org/10.1016/j.neuron.2023.06.015"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.8058006",
+      "URL": "https://zenodo.org/records/8058006"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' preprocessing (Seger et al. 2023)",
+      "Description": "Initial preprocessing as described in the paper, downsampled to 250 Hz, cut into trials with 2 s buffers, int16, hippocampal contacts only (record text)."
+    },
+    {
+      "Name": "dep1023e_conv.py",
+      "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels, BrainVision INT_16 (values unchanged); release files in sourcedata/. Code in code/."
+    }
+  ]
+}

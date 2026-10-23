@@ -1,0 +1,287 @@
+[
+{
+"stem": "sub-01_ses-env2_task-navigation_ieeg",
+"max_rel_err_f32": 0.0,
+"int16_exact": true
+},
+{
+"stem": "sub-01_ses-env2_task-simulation_ieeg",
+"max_rel_err_f32": 0.0,
+"int16_exact": true
+},
+{
+"stem": "sub-01_ses-env2_task-practice_ieeg",
+"max_rel_err_f32": 0.0,
+"int16_exact": true
+},
+{
+"stem": "sub-01_ses-env2_task-storefront_ieeg",
+"max_rel_err_f32": 0.0,
+"int16_exact": true
+},
+{
+"stem": "sub-01_ses-env2_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0,
+"int16_exact": true
+},
+{
+"stem": "sub-02_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env2_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env2_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env2_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env2_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-02_ses-env2_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env2_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env2_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env2_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env2_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-03_ses-env2_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env2_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env2_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env2_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env2_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-04_ses-env2_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-05_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-05_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-05_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-05_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-05_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-06_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-06_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-06_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-06_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-06_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-07_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-07_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-07_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-07_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-07_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-08_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-08_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-08_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-08_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-08_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-09_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-09_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-09_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-09_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-09_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-10_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-10_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-10_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-10_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-10_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-11_ses-env1_task-navigation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-11_ses-env1_task-simulation_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-11_ses-env1_task-practice_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-11_ses-env1_task-storefront_ieeg",
+"max_rel_err_f32": 0.0
+},
+{
+"stem": "sub-11_ses-env1_task-crosshair_ieeg",
+"max_rel_err_f32": 0.0
+}
+]

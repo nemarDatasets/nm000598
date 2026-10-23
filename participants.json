@@ -1,0 +1,22 @@
+{
+  "release_subject_ID": {
+    "Description": "electrode.info.subject_ID in the release"
+  },
+  "env_version": {
+    "Description": "electrode.info.env_version (paradigm version)"
+  },
+  "n_electrodes": {
+    "Description": "number of released (hippocampal) electrode contacts"
+  },
+  "anat_loc": {
+    "Description": "release anatomical labels of the contacts"
+  },
+  "signal_s": {
+    "Description": "summed duration of all released trials of this participant (including the 2 s buffers)",
+    "Units": "s"
+  },
+  "signal_s_without_buffers": {
+    "Description": "same without the 2 s buffers at both ends of every trial",
+    "Units": "s"
+  }
+}

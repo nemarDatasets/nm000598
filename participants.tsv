@@ -1,0 +1,12 @@
+participant_id	release_subject_ID	env_version	n_electrodes	anat_loc	signal_s	signal_s_without_buffers
+sub-01	1	env2	6	Anterior hippocampus;Posterior hippocampus	1953.064	1433.064
+sub-02	2	env1,env2	12	Anterior hippocampus;Posterior hippocampus	5413.272	4373.272
+sub-03	3	env1,env2	10	Anterior hippocampus;Posterior hippocampus	3348.264	2652.264
+sub-04	4	env1,env2	18	Anterior hippocampus;Posterior hippocampus	4776.292	3736.292
+sub-05	5	env1	12	Anterior hippocampus;Posterior hippocampus	2166.024	1654.024
+sub-06	6	env1	6	Anterior hippocampus;Posterior hippocampus;Posterior hippocampus remnanat	2461.292	1941.292
+sub-07	7	env1	3	Anterior hippocampus;WM near posterior hippocampus	2748.316	2236.316
+sub-08	8	env1	7	Anterior hippocampus;Posterior hippocampus	2682.588	2162.588
+sub-09	9	env1	6	Anterior hippocampus;Posterior hippocampus	3765.128	3269.128
+sub-10	10	env1	4	Anterior hippocampus;Posterior hippocampus	2318.972	1798.972
+sub-11	11	env1	3	Posterior hippocampus	2353.884	1833.884
