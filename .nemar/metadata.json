@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sarah Seger": {},
+    "Brad C Lega": {},
+    "Arne D Ekstrom": {
+      "orcid": "0000-0002-6812-2368"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8058006",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuron.2023.06.015",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000598",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000598",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Hippocampal theta during navigation and mental simulation (Seger, Lega, Ekstrom 2023; Zenodo 8058006) - private NEMAR copy, derivative",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "698 MB (228 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Trial-level intracranial EEG from hippocampal contacts of 11 participants performing a virtual-town navigation and mental simulation paradigm, derived from the Seger, Lega and Ekstrom (2023) Zenodo release. Data are preprocessed, downsampled to 250 Hz trials with 2 s buffers, and concatenated per participant and condition into BrainVision runs. The source study examined whether memory-related processing is the primary driver of human hippocampal theta oscillations.",
+  "methods_description": "Trials of hippocampal iEEG contacts were preprocessed by the original authors and downsampled to 250 Hz, with 2 s buffers flanking each trial. Trials were concatenated per participant and condition and written as BrainVision files (INT_16 where release values were integers, otherwise float32). Tasks included navigation, mental simulation, practice navigation, storefront and crosshair presentation across two virtual town versions.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+    },
+    {
+      "term": "spatial navigation"
+    },
+    {
+      "term": "mental simulation"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+    }
+  ],
+  "source_hash": "c972a86129905307f97e7036ba5827d4c63ce8aa5f4a6073e7933ec98558ec22"
+}
