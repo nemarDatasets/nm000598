@@ -41,3 +41,9 @@ continuous signal.
 - nm000592 (Seger et al. 2025, ripples and order memory, Zenodo 16414852) holds continuous free-recall sessions of a different
   study (participants `subj_229`..`subj_320`). This release numbers its participants 1-11 without a cross-reference,
   so whether some people took part in both studies cannot be determined from the files; the recordings (task, sessions) differ.
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- Participant 1's channels have a median standard deviation of 770-970 against 55-210 in the other participants (values as released,
+  units not stated); the release gives no reason. Treat its scale separately.
+- Same UTSW patient pool as nm000592 and nm000616 (renumbered 1-11 here), so the same people may appear there.
