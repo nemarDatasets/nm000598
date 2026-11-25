@@ -3,4 +3,4 @@
 
 Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
   - README: participant 1 scale and UTSW pool overlap noted.
-
+  - Trigger BIDS validation CI.
