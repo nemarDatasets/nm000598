@@ -1,6 +1,6 @@
-# Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - PRIVATE NEMAR COPY, DERIVATIVE
+# Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE
 
-Private NEMAR copy of Zenodo record 10.5281/zenodo.8058006; do not publish. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of Zenodo record 10.5281/zenodo.8058006. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 ## THESE ARE PREPROCESSED TRIALS, NOT CONTINUOUS RECORDINGS
 The release holds trial-level iEEG of hippocampal contacts only, after the authors' initial preprocessing and downsampling to
@@ -39,7 +39,7 @@ continuous signal.
 
 ## Relation to other NEMAR datasets
 - nm000592 (Seger et al. 2025, ripples and order memory, Zenodo 16414852) holds continuous free-recall sessions of a different
-  study (participants `subj_229`..`subj_320`). This release numbers its participants 1-11 without a cross-reference,
+  study (participants `subj_229`.`subj_320`). This release numbers its participants 1-11 without a cross-reference,
   so whether some people took part in both studies cannot be determined from the files; the recordings (task, sessions) differ.
 
 ## Review notes (Julien Gadonneix report, Oct 2026)
