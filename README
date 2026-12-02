@@ -9,6 +9,11 @@ second (500 sample) buffer flanking both ends"). Each run here is one condition 
 release order, so the run is discontinuous at every trial boundary (`RecordingType` = epoched). Do not analyse a run as a
 continuous signal.
 
+
+## Citation and contact
+
+Sarah Seger, Brad C Lega, Arne D Ekstrom. "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE". https://zenodo.org/records/8058006. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - Zenodo: Sarah Seger, Brad C Lega, Arne D Ekstrom, "Memory related processing is the primary driver of human hippocampal theta
   oscillations" (2023), doi:10.5281/zenodo.8058006. Licence stated by the record: "Creative Commons Attribution 4.0 International"
@@ -51,3 +56,12 @@ continuous signal.
 ## Ethics
 
 University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015)..
+
+## At a glance
+
+- 11 participant(s); task(s): crosshair, navigation, practice, simulation, storefront (conversion is signal-identical; details in Conversion below).
