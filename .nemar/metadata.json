@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal theta intracranial EEG during navigation and mental simulation",
-  "description": "Derivative iEEG dataset of hippocampal contacts from 11 epilepsy patients performing a virtual-town navigation and mental simulation task. The release contains preprocessed, epoched trial-level data downsampled to 250 Hz with 2 s buffers, concatenated per participant and condition. It supports analysis of memory-related hippocampal theta oscillations.",
-  "methods_description": "Intracranial EEG from hippocampal contacts was preprocessed by the original authors and downsampled to 250 Hz. Trials were cut with 2 s buffers at both ends. They were then concatenated per participant and condition and written as BrainVision files (INT_16 where the release values are integers, otherwise float32). Tasks included navigation, mental simulation, practice, storefront and crosshair presentation. The paradigm had two versions of the virtual town.",
+  "title": "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE",
+  "description": "Preprocessed trial-level intracranial EEG recorded from hippocampal contacts in 11 epilepsy patients performing virtual-town navigation and mental simulation tasks. The data are a signal-identical BIDS derivative of a Zenodo release accompanying a study showing that memory-related processing is the primary driver of human hippocampal theta oscillations. Trials were downsampled to 250 Hz, include 2 s buffers at both ends, and are concatenated per participant and condition.",
+  "methods_description": "Hippocampal iEEG contacts were recorded during virtual-town navigation, mental simulation, practice, storefront and crosshair trials in two paradigm versions. The authors' initial preprocessing downsampled the data to 250 Hz and cut it into trials with 2 s buffers. Trials were concatenated per participant and condition and written as BrainVision files (INT_16 where the release values are integers, otherwise float32).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "Hippocampus",
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "49f83bb6eae3c033abffd2f9461a008b8a94ddbe96e2cfa6b28af027f9b09b18"
+  "source_hash": "76ef83acf29f7f3e8ec2914f4db00834c827a94c245d2f87689d9eb232a6ccea"
 }
