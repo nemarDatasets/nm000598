@@ -72,3 +72,9 @@ University of Texas Southwestern Medical Center Institutional Review Board; writ
 ## Conversion
 
 Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' preprocessing (Seger et al. 2023), dep1023e_conv.py without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
+
+## Preprocessing in the source versus the NEMAR conversion
+
+Done by the data authors before release (Seger, Lega and Ekstrom 2023; Zenodo record 8058006): the initial preprocessing described in their paper, downsampling to 250 Hz, cutting into trials with a 2 s (500 sample) buffer at both ends, conversion to int16, and selection of hippocampal contacts only. These steps are part of the source files and cannot be undone or inspected here.
+
+Done by the NEMAR conversion (`code/`, `dep1023e_conv.py`): the trials of each participant and condition were concatenated in release order into one run, all contacts of a participant were written as channels of one BrainVision file (INT_16), and BIDS file names and sidecars were created. The conversion did not filter, resample, re-reference, rescale or otherwise change any signal value: the sampling rate in the sidecars (250 Hz) is the source's.
