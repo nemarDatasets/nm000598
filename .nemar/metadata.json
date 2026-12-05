@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE",
-  "description": "Preprocessed trial-level intracranial EEG recorded from hippocampal contacts in 11 epilepsy patients performing virtual-town navigation and mental simulation tasks. The data are a signal-identical BIDS derivative of a Zenodo release accompanying a study showing that memory-related processing is the primary driver of human hippocampal theta oscillations. Trials were downsampled to 250 Hz, include 2 s buffers at both ends, and are concatenated per participant and condition.",
-  "methods_description": "Hippocampal iEEG contacts were recorded during virtual-town navigation, mental simulation, practice, storefront and crosshair trials in two paradigm versions. The authors' initial preprocessing downsampled the data to 250 Hz and cut it into trials with 2 s buffers. Trials were concatenated per participant and condition and written as BrainVision files (INT_16 where the release values are integers, otherwise float32).",
+  "description": "A BIDS derivative of intracranial EEG recordings from hippocampal contacts in 11 epilepsy patients performing virtual-town navigation and mental simulation tasks. The data are trial-level, preprocessed and downsampled to 250 Hz, with 2 s buffers flanking each trial, and are a signal-identical conversion of the Zenodo release accompanying a study of memory-related drivers of human hippocampal theta oscillations. Trials are concatenated per participant and condition across two versions of the virtual environment.",
+  "methods_description": "Hippocampal iEEG was recorded during navigation between stores in a virtual town, mental simulation of routes, practice navigation, and storefront and crosshair presentation trials. The authors' preprocessing downsampled the data to 250 Hz and cut trials with 2 s buffers. Trials were then concatenated per participant and condition and written as BrainVision files (INT_16 where values are integers, otherwise float32).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,9 +23,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+      "term": "theta oscillations"
     },
     {
       "term": "spatial navigation"
@@ -80,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "76ef83acf29f7f3e8ec2914f4db00834c827a94c245d2f87689d9eb232a6ccea"
+  "source_hash": "40293e55330ace22d8f9aed0cbcd6dcc43b0f2033c66f2c272ceb22473df5d8c"
 }
