@@ -1,5 +1,5 @@
 {
-  "Name": "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE",
+  "Name": "Memory related processing is the primary driver of human hippocampal theta oscillations",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -29,7 +29,7 @@
       "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels, BrainVision INT_16 (values unchanged); release files in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015)."
   ]

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE",
+  "title": "Memory related processing is the primary driver of human hippocampal theta oscillations",
   "description": "Intracranial EEG recordings from hippocampal contacts of 11 epilepsy patients performing virtual-town navigation and mental simulation tasks, supporting analysis of memory-related drivers of human hippocampal theta oscillations. This is a BIDS derivative of a Zenodo release, containing preprocessed trial-level data downsampled to 250 Hz with 2 s buffers, concatenated per participant and condition. Tasks include navigation, simulation, practice, storefront and crosshair presentation trials across two virtual town versions.",
   "methods_description": "Hippocampal iEEG was preprocessed by the original authors, downsampled to 250 Hz and cut into trials with 2 s buffers. The conversion concatenated trials per participant and condition and wrote all contacts as channels in BrainVision files (INT_16 or float32) without altering signal values. Participants navigated routes between stores in a virtual town and then mentally simulated them.",
   "license": "CC-BY-4.0",
