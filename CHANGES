@@ -1,3 +1,8 @@
+1.0.7 2026-12-05
+  - aligned dataset Name with source metadata title.
+  - aligned README H1 title with dataset Name.
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-05
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
