@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Memory related processing is the primary driver of human hippocampal theta oscillations",
-  "description": "A BIDS derivative intracranial EEG (iEEG) dataset of hippocampal contacts from 11 epilepsy patients performing virtual navigation and mental simulation tasks in two versions of a virtual town. It contains preprocessed, trial-level data downsampled to 250 Hz with 2 s buffers at each trial end, converted from the Zenodo release accompanying a study of hippocampal theta oscillations and memory-related processing. Trials are concatenated per participant and condition (navigation, simulation, practice, storefront, crosshair).",
-  "methods_description": "Intracranial EEG from hippocampal contacts was recorded during virtual town navigation and mental simulation tasks. The authors preprocessed the data, downsampled it to 250 Hz, and cut it into trials with 2 s buffers. The trials were then concatenated per participant and condition and written as BrainVision files without altering signal values.",
+  "description": "A BIDS-formatted derivative intracranial EEG dataset of hippocampal contacts from 11 epilepsy patients performing virtual navigation and mental simulation tasks in a virtual town. It accompanies a study showing that memory-related processing is the primary driver of human hippocampal theta oscillations. The data are preprocessed, trial-level recordings downsampled to 250 Hz with 2 s buffers, concatenated per participant and condition, and converted from the authors' Zenodo release.",
+  "methods_description": "Intracranial EEG was recorded from hippocampal contacts during navigation between stores in a virtual town (two environment versions), followed by mental simulation of the route, plus practice, storefront and crosshair presentation trials. The authors' preprocessing downsampled the data to 250 Hz and cut trials with 2 s buffers. The BIDS conversion concatenated trials per participant and condition and wrote BrainVision files without altering signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Hippocampus",
@@ -28,15 +28,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
     },
     {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    },
-    {
       "term": "spatial navigation"
     },
     {
       "term": "mental simulation"
+    },
+    {
+      "term": "Memory",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ce4d6ca5716b35c8a7bbe6500f0065313528e3d7ee240d7e623906aec6d1de38"
+  "source_hash": "b9f060acdd22072cc5922eafaa1cd80dfcae3f320346a03efe42354d955eee6c"
 }
