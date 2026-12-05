@@ -29,7 +29,7 @@
       "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels, BrainVision INT_16 (values unchanged); release files in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015)."
   ]

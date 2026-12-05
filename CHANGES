@@ -1,3 +1,9 @@
+1.0.4 2026-12-05
+  - set dataset Name (strip).
+  - aligned dataset Name with source metadata title.
+  - aligned README H1 title with dataset Name.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-05
   - set dataset Name to the exact upstream title.
   - aligned dataset Name with source metadata title.
