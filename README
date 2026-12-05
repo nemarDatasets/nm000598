@@ -1,5 +1,8 @@
 # Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE
 
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE. This deposit contains 11 participant(s); 2 session label(s); 70 iEEG recording(s); task(s): crosshair, navigation, practice, simulation, storefront. Source record: https://zenodo.org/records/8058006.
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.8058006. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 ## THESE ARE PREPROCESSED TRIALS, NOT CONTINUOUS RECORDINGS
@@ -59,9 +62,13 @@ University of Texas Southwestern Medical Center Institutional Review Board; writ
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015)..
 
 ## At a glance
 
 - 11 participant(s); task(s): crosshair, navigation, practice, simulation, storefront (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' preprocessing (Seger et al. 2023), dep1023e_conv.py without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
