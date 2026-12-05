@@ -22,15 +22,15 @@
   "GeneratedBy": [
     {
       "Name": "Authors' preprocessing (Seger et al. 2023)",
-      "Description": "Initial preprocessing as described in the paper, downsampled to 250 Hz, cut into trials with 2 s buffers, int16, hippocampal contacts only (record text)."
+      "Description": "Initial preprocessing as described in the paper, then downsampled to 250 Hz and cut into trials with a 2 s (500 sample) buffer at both ends; hippocampal contacts only (record text)."
     },
     {
       "Name": "dep1023e_conv.py",
-      "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels, BrainVision INT_16 (values unchanged); release files in sourcedata/. Code in code/."
+      "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels of one BrainVision file (INT_16 for 5 runs whose release values are int16, float32 for 65 runs whose release values are float64; every value exactly representable, read back and compared); release files in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "EthicsApprovals": [
-    "University of Texas Southwestern Medical Center Institutional Review Board; written informed consent (doi:10.1016/j.neuron.2023.06.015)."
+    "Each participants provided written informed consent to participants in the study, which was approved by the University of Texas Southwestern Medical Center Institutional Review Board."
   ]
 }

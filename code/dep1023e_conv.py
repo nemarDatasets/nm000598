@@ -276,10 +276,6 @@ continuous signal.
 - `sourcedata/zenodo-8058006/`: all {len(files)} release electrode files (MAT text-header creation day set to 01; data bytes
   identical), including the navigation positions (`nav_position`) that are not written as iEEG.
 
-## Relation to other NEMAR datasets
-- nm000592 (Seger et al. 2025, ripples and order memory, Zenodo 16414852) holds continuous free-recall sessions of a different
-  study (participants `subj_229`..`subj_320`). This release numbers its participants 1-{len(subs)} without a cross-reference,
-  so whether some people took part in both studies cannot be determined from the files; the recordings (task, sessions) differ.
 """)
     open(os.path.join(OUT, ".bidsignore"), "w").write("code/\n")
     return recs, [f"sub-{s:02d}" for s in subs], hrs_all, src_ok, dict(hours_without_buffers=hrs_nobuf, n_electrodes=len(E))
