@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Memory related processing is the primary driver of human hippocampal theta oscillations",
-  "description": "A BIDS derivative intracranial EEG (iEEG) dataset of hippocampal contacts from 11 epilepsy patients performing virtual-town navigation, mental simulation, and presentation tasks. It is a signal-identical BIDS conversion of the Zenodo release accompanying Seger et al. (2023), who examined whether memory-related processing is the primary driver of human hippocampal theta oscillations. Data are preprocessed, trial-level recordings downsampled to 250 Hz with 2 s buffers, concatenated per participant and condition.",
-  "methods_description": "Trial-level iEEG from hippocampal contacts was preprocessed by the original authors, downsampled to 250 Hz, and cut into trials with 2 s buffers at both ends. Participants performed navigation between stores in a virtual town followed by mental simulation of the route, plus practice, storefront, and crosshair presentation trials. The NEMAR conversion concatenated trials per participant and condition into BrainVision files without altering signal values.",
+  "description": "Trial-level intracranial EEG (iEEG) from hippocampal contacts of 11 epilepsy patients performing virtual-town navigation and mental simulation tasks. Data come from a study showing that memory-related processing is the primary driver of human hippocampal theta oscillations. This BIDS derivative of the Zenodo release holds preprocessed trials downsampled to 250 Hz, concatenated per participant and condition, with 2 s buffers at both ends of each trial.",
+  "methods_description": "iEEG was recorded with a Nihon Kohden EEG-1200 clinical system at 1000 Hz, referenced to a common intracranial contact. The authors preprocessed the data, downsampled it to 250 Hz, and cut it into trials with 2 s buffers. Only hippocampal contacts are released. Participants navigated routes between stores in a virtual town and then mentally simulated them. The BIDS conversion concatenated trials per participant and condition and stored them as BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,15 +18,14 @@
       "term": "iEEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
       "term": "Hippocampus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "theta oscillations"
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
     },
     {
       "term": "Memory",
@@ -81,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8fa70bd89522651d747b6a2882ea3c643ebba7741a44445e86def46572bc2ae1"
+  "source_hash": "ceec601bc36b6f1cbacab3a9ed0cc4671fb1a41763ad3d6bc5819ee1d4ac8342"
 }
