@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (derivative) iEEG dataset: Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE. This deposit contains 11 participant(s); 2 session label(s); 70 iEEG recording(s); task(s): crosshair, navigation, practice, simulation, storefront. Source record: https://zenodo.org/records/8058006.
+BIDS (derivative) iEEG dataset: Memory related processing is the primary driver of human hippocampal theta oscillations. This deposit contains 11 participant(s); 14 session label(s); 70 iEEG recording(s); task(s): crosshair, navigation, practice, simulation, storefront. Source record: https://zenodo.org/records/8058006.
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.8058006. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 ## THESE ARE PREPROCESSED TRIALS, NOT CONTINUOUS RECORDINGS
@@ -15,7 +15,7 @@ continuous signal.
 
 ## Citation and contact
 
-Sarah Seger, Brad C Lega, Arne D Ekstrom. "Hippocampal theta during navigation and mental simulation (Seger, Lega & Ekstrom 2023) - DERIVATIVE". https://zenodo.org/records/8058006. This deposit is a signal-identical BIDS conversion of that release.
+Sarah Seger, Brad C Lega, Arne D Ekstrom. "Memory related processing is the primary driver of human hippocampal theta oscillations". https://zenodo.org/records/8058006. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 - Zenodo: Sarah Seger, Brad C Lega, Arne D Ekstrom, "Memory related processing is the primary driver of human hippocampal theta

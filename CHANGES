@@ -1,3 +1,8 @@
+1.0.8 2026-12-05
+  - README: stale working title replaced by the exact title of Zenodo record 8058006.
+  - README reconciled with the tree (sessions: README said 2, tree has 14).
+  - Version in dataset_description.json set to 1.0.8 (was 1.0.7).
+
 1.0.7 2026-12-05
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
