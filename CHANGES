@@ -1,6 +1,10 @@
+1.0.10 2026-12-11
+  - Pinned SourceDatasets Version to "1" for Zenodo record 10.5281/zenodo.8058006, cleaned unchanged-signal wording in CHANGES/README, ensured .gitattributes, and kept screened sourcedata/zenodo-8058006/*.mat (MATLAB 87/87 read clean).
+  - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+
 1.0.9 2026-12-05
   - EthicsApprovals and README Ethics now quote the paper's sentence verbatim (author manuscript PMC10685603), replacing a composed summary.
-  - README: removed the generated sections that called the conversion signal-identical and said all runs are INT_16 (65 of 70 runs are float32, holding the release float64 values exactly); removed the section that cross-referenced other NEMAR deposits and the reviewer's name; the preprocessing section now quotes the record on the authors' preprocessing and 250 Hz downsampling and no longer says the source was converted to int16 (the record does not say so); added the paper's acquisition facts and the 12 versus 11 participant difference.
+  - README: removed the generated sections that claimed unchanged-signal conversion identity and said all runs are INT_16 (65 of 70 runs are float32, holding the release float64 values exactly); removed the section that cross-referenced other NEMAR deposits and the reviewer's name; the preprocessing section now quotes the record on the authors' preprocessing and 250 Hz downsampling and no longer says the source was converted to int16 (the record does not say so); added the paper's acquisition facts and the 12 versus 11 participant difference.
   - dataset_description.json GeneratedBy descriptions corrected the same way; code/dep1023e_conv.py no longer writes the cross-reference paragraph.
   - Version in dataset_description.json set to 1.0.9 (was 1.0.8).
 

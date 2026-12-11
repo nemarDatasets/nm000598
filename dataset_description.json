@@ -16,7 +16,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8058006",
-      "URL": "https://zenodo.org/records/8058006"
+      "URL": "https://zenodo.org/records/8058006",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
@@ -29,7 +30,7 @@
       "Description": "Trials concatenated per (participant, condition), all contacts of a participant as channels of one BrainVision file (INT_16 for 5 runs whose release values are int16, float32 for 65 runs whose release values are float64; every value exactly representable, read back and compared); release files in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "EthicsApprovals": [
     "Each participants provided written informed consent to participants in the study, which was approved by the University of Texas Southwestern Medical Center Institutional Review Board."
   ]
