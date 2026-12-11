@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Memory related processing is the primary driver of human hippocampal theta oscillations",
-  "description": "Trial-level intracranial EEG (iEEG) from hippocampal contacts of 11 epilepsy patients performing virtual-town navigation and mental simulation tasks. Data come from a study showing that memory-related processing is the primary driver of human hippocampal theta oscillations. This BIDS derivative of the Zenodo release holds preprocessed trials downsampled to 250 Hz, concatenated per participant and condition, with 2 s buffers at both ends of each trial.",
-  "methods_description": "iEEG was recorded with a Nihon Kohden EEG-1200 clinical system at 1000 Hz, referenced to a common intracranial contact. The authors preprocessed the data, downsampled it to 250 Hz, and cut it into trials with 2 s buffers. Only hippocampal contacts are released. Participants navigated routes between stores in a virtual town and then mentally simulated them. The BIDS conversion concatenated trials per participant and condition and stored them as BrainVision files.",
+  "description": "Trial-level intracranial EEG from hippocampal contacts of 11 epilepsy patients performing virtual-town navigation and mental simulation tasks, supporting the finding that memory-related processing is the primary driver of human hippocampal theta oscillations. The data were preprocessed by the original authors, downsampled to 250 Hz, and cut into trials with 2 s buffers at both ends. This BIDS derivative conversion concatenates trials per participant and condition into BrainVision files, with sessions corresponding to two versions of the virtual environment.",
+  "methods_description": "iEEG was recorded with a Nihon Kohden EEG-1200 clinical system at 1000 Hz, referenced to a common intracranial contact. Participants navigated routes between stores in a virtual town and then mentally simulated them. The authors' initial preprocessing was followed by downsampling to 250 Hz and epoching with 2 s buffers. Only hippocampal contacts are included.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Hippocampus",
@@ -23,9 +23,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+      "term": "theta oscillations"
     },
     {
       "term": "Memory",
@@ -71,6 +69,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -80,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ceec601bc36b6f1cbacab3a9ed0cc4671fb1a41763ad3d6bc5819ee1d4ac8342"
+  "source_hash": "88455430ead43fb807edb78c7ef086cdddec18719aeea67491e7c6f47acefc8b"
 }
